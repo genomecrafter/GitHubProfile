@@ -1,12 +1,12 @@
 # 💫 About Me:
 👋 Hi, I’m @genomecrafter<br>
-**Working on:** Exploring computational neuroscience & ML/DL projects with curiosity and a learning mindset.<br>
-**Collaborating on:** Neuro-inspired AI, interdisciplinary research, and knowledge-sharing with peers.<br>
-**Help with:** Discussions on brain-inspired models, problem-solving, and collaborative exploration.<br>
-**Learning:** Algorithms, neural data analysis, and bridging neuroscience with AI to build better insights.<br>
-**Ask me about:** Machine learning basics, neuroscience concepts, Python/MATLAB workflows, and research tools.<br>
+**Working on:** Agentic AI, Efficient AI, NeuroAI, and Machine Learning.<br>
+**Collaborating on:** Neuro-inspired AI, interdisciplinary research and knowledge-sharing with peers.<br>
+**Help with:** Discussions on brain-inspired models, problem-solving and collaborative exploration.<br>
+**Learning:** Algorithms, data analysis and bridging neuroscience with AI to build efficient systems with better insights.<br>
+**Ask me about:** Machine Learning, Computational Neuroscience, Python, MATLAB, research workflows and data analysis.<br>
 **Fun fact:** I enjoy stepping into completely new domains and learning from scratch.<br>
-**Open to:** Internships and job opportunities in tech, research, and interdisciplinary roles.
+**Open to:** Research collaborations, Internships and job opportunities in AI, NeuroAI and interdisciplinary tech.
 
 ## 🌐 Socials:
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@nsr16)
